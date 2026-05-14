@@ -1,0 +1,2 @@
+4SmartP.glb filter=lfs diff=lfs merge=lfs -text
+4iphone.usdc filter=lfs diff=lfs merge=lfs -text
